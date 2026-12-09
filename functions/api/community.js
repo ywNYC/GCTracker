@@ -30,7 +30,8 @@ const IP_DAILY_CAP = 20;
 // commentLike 与 timeline/rfe/switch/cost/poll/wall/question/postgc 全部
 // 不受影响，GET 读取照常。恢复写入：把 COMMENTS_PAUSED 改回 false 即可
 // （仅此一处开关），前端闸在 src/CommunityPage.jsx 的 BulletinTalk，同批恢复。
-const COMMENTS_PAUSED = true;
+// UI-C1 裁决 A（2026-12-09 用户点选）：观察期满，恢复评论写入。
+const COMMENTS_PAUSED = false;
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), {
