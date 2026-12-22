@@ -41,6 +41,10 @@ const shouldNotify = (update, alerts) => {
   if (becameCurrent && wants('whenCurrent')) return 'becameCurrent';
   if (retro && (wants('retrogression') || wants('monthlyUpdates'))) return 'retrogression';
   if (moved && wants('monthlyUpdates')) return 'movement';
+  // Opt-in per subscriber (alerts.alwaysMonthly === true): send every issue
+  // even when their own category did not move. Explicit true only — unset
+  // keeps the default no-change silence for everyone else.
+  if (alerts?.alwaysMonthly === true) return 'monthlyAlways';
   return null;
 };
 
