@@ -1,10 +1,14 @@
 {
-  "scrapedAt": "2026-12-04T15:07:17.243Z",
+  "scrapedAt": "2026-12-23T15:07:08.217Z",
   "sourceUrl": "https://www.uscis.gov/visabulletininfo",
   "current": {
     "month": "2026-12",
     "family": "filing",
     "employment": "filing"
   },
-  "next": null
+  "next": {
+    "month": "2027-01",
+    "family": "filing",
+    "employment": "filing"
+  }
 }
